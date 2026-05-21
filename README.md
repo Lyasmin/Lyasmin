@@ -2,7 +2,7 @@
 
 # Larissa Yasmin
 
-**QA Engineer** · Manual & Automation Testing
+**Junior QA** · Manual & Automation Testing
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larissa-yasmin/)
 [![Email](https://img.shields.io/badge/l.yasminsouza%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:l.yasminsouza@gmail.com)
