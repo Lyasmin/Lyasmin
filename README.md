@@ -13,7 +13,8 @@
 
 ### About me
 
-Mechanical Engineer with a background in automotive quality — supplier evaluation, root cause analysis, and non-conformance reporting. Now applying that same analytical mindset to software QA.
+Mechanical Engineer with experience in automotive quality — supplier evaluation, root cause analysis, and non-conformance reporting. During a postgraduate degree in Full Stack Development, I discovered Quality Assurance and immediately recognized the connection with everything I had already been doing.
+Today I focus on QA, building my portfolio and giving back as a volunteer mentor at Lume Stack · Profissão QA, supporting others who are making the same transition.
 
 ---
 
