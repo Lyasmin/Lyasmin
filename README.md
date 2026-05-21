@@ -1,29 +1,38 @@
-# Larissa Yasmin QA Jr. Portfolio
-## About me 👋
-I am a Mechanical Engineer with solid experience in Quality within the automotive industry. I started my career as a Process Analyst, where I developed a critical view of production flows, failure identification, and continuous improvement.
+<div align="center">
 
-Later, I worked in Supplier Product Quality, being responsible for evaluating components used in motorcycle assembly. In this role, I analyzed not only the product itself but also the full context of issues, investigating whether the root cause was related to manufacturing processes, assembly, handling, or operator actions.
+# Larissa Yasmin
 
-When a defect was identified as product-related, I conducted technical analysis and created non-conformance reports (trouble reports), which were sent to suppliers for corrective actions.
+**QA Engineer** · Manual & Automation Testing
 
-This experience strengthened my skills in critical thinking, root cause analysis, technical communication, and quality assurance.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larissa-yasmin/)
+[![Email](https://img.shields.io/badge/l.yasminsouza%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:l.yasminsouza@gmail.com)
+
+</div>
+
 ---
-*Connect with me on [LinkedIn](https://www.linkedin.com/in/larissa-yasmin/) | [Email](mailto:l.yasminsouza@gmail.com)*
 
-## Transition to Technology
+### About me
 
-I am currently transitioning into the technology field, starting with web development. During this journey, I found a strong alignment with Quality Assurance (QA), as it directly connects with my previous experience.
+Mechanical Engineer with a background in automotive quality — supplier evaluation, root cause analysis, and non-conformance reporting. Now applying that same analytical mindset to software QA.
 
-My background allows me to:
+---
 
-- Identify issues with an analytical mindset
+### Skills
 
-- Design structured test scenarios
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 
-- Understand the impact of defects on the final product
+`E2E Testing` `API Testing` `Page Object Model` `Test Case Design` `Requirements Specification` `Traceability Matrix` `Root Cause Analysis` `Agile`
 
-- Investigate problems and validate solutions
+---
 
-## Goal
+### Projects
 
-To work as a QA professional in the technology field, applying my experience from the automotive industry to ensure reliable, efficient, and high-quality digital products.
+| Project | Stack | Description |
+|---|---|---|
+| [OrangeHRM · E2E Automation](https://github.com/Lyasmin/orangehrm-cypress-automation) | Cypress · JS · POM | Login and user data flows automated with Page Object Model |
+| SauceDemo · Test Documentation *(in progress)* | IEEE 830 | 54 test cases · 5 modules · traceability matrix |
