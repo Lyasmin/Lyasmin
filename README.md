@@ -1,8 +1,8 @@
 <div align="center">
 
-# Larissa Yasmin
+# Larissa Yasmin C. Souza
 
-**Junior QA** · Manual Testing · Learning Test Automation · Based in Estonia
+**Junior QA Engineer** · Manual Testing · Learning Test Automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larissa-yasmin/)
 [![Email](https://img.shields.io/badge/l.yasminsouza%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:l.yasminsouza@gmail.com)
@@ -13,9 +13,9 @@
 
 ### About me
 
-Mechanical engineer moving into software QA. Four years in automotive supplier quality (supplier audits, root cause analysis, non-conformance reports) taught me to look for defects before they reach the customer. Now I bring the same mindset to software testing, building my skills through hands-on portfolio projects.
+Mechanical engineer moving into software QA. Four years in Automotive Supplier Quality (supplier audits, root cause analysis, non-conformance reports) taught me to look for defects before they reach the customer. Now I bring the same mindset to software testing, building my skills through hands-on portfolio projects.
 
-Postgraduate in Full Stack Development · Programming at kood/Jõhvi (Estonia) · Mentee in the Women Go Tech acceleration programme · Volunteer mentor at Lume Stack · Profissão QA
+Postgraduate in Full Stack Development · Programming at kood/Jõhvi (Estonia) · Mentee in the Women Go Tech acceleration programme · Volunteer mentor at Lume Stack
 
 ---
 
